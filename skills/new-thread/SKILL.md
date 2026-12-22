@@ -38,6 +38,15 @@ Use the first option this app has:
    paste this, filled in, in a code block:
    `Read <path>/START-HERE.md first, then carry on with the job it describes.`
 
+**On a phone (Remote Control).** The app refuses to start a session when the user is on Remote Control and this chat was
+itself started or forked from another chat. No skill can switch that off, so do not look for a way around it:
+1. Try once. If refused, do not retry in the same turn. Say why in one line.
+2. Give one paste line per job, most urgent first, each in its own code block. Say the new chats have not started.
+3. When the user writes again, try once more, since they may be back at the computer. First list the open sessions, so a
+   chat they already opened by hand is not doubled. If it works, tell them not to use the old paste lines.
+4. Suggest a "Home base" chat: one they open by hand on the computer and leave there. The app allows starting threads
+   from a chat the user opened, also from the phone.
+
 If moving it to top level fails, say so and tell the user how: right-click the new chat and detach it.
 
 ## 3. Let go here
