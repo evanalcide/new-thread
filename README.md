@@ -18,14 +18,14 @@ project. Then open a new chat and type `/new-thread`.
 Mac or Linux:
 
 ```bash
-git clone <this repo> new-thread-skill
+git clone https://github.com/evanalcide/new-thread.git new-thread-skill
 mkdir -p ~/.claude/skills && cp -r new-thread-skill/skills/new-thread ~/.claude/skills/
 ```
 
 Windows PowerShell:
 
 ```powershell
-git clone <this repo> new-thread-skill
+git clone https://github.com/evanalcide/new-thread.git new-thread-skill
 New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
 Copy-Item -Recurse new-thread-skill\skills\new-thread "$HOME\.claude\skills\"
 ```
